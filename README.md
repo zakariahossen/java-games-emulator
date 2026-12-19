@@ -54,7 +54,7 @@ from source with a few extra setup steps.
 For Debian, Ubuntu, Linux Mint and other Debian-based **64-bit (amd64)** systems.
 
 **1. Download the package:**
-
+[![Download Java Games Emulator](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/java-games-emulator/files/latest/download)
 [![Download Java Games Emulator](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/java-games-emulator/files/latest/download)
 [![Download from Google Drive](https://img.shields.io/badge/Download-Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/19OAOUCzQGdr-LnRW74f-lmuZWtpRANJ5/view?usp=sharing)ow
 [![Video: install the .deb](https://img.shields.io/badge/Video-Install%20the%20.deb-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](YOUR_DEB_VIDEO_LINK)
